@@ -90,6 +90,7 @@ h1{font-size:clamp(30px,4.1vw,52px);line-height:1.08;margin:0 0 14px;font-weight
 .wave p{margin:0;color:var(--mut)}
 .must{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;border-top:3px solid var(--green);padding-top:22px}
 .must strong{color:var(--ink)}
+.must .core{font-size:clamp(19px,1.8vw,22px);line-height:1.35;margin:0}
 @media(max-width:760px){.must{grid-template-columns:minmax(0,1fr)}}
 
 /* topics */
@@ -194,28 +195,28 @@ footer img{width:200px}footer p{margin:0;max-width:70ch}footer a{color:var(--gre
   <div class="wrap">
     <div class="head">
     <h2>Three waves of AI are creating new network optimization problems</h2>
-    <p class="lead">Network systems—spanning communication, transportation and logistics, information, social, and financial domains—pose large-scale optimization problems in routing, topology design, resource allocation, and scheduling, problems that evolutionary and nature-inspired computation (EC) has addressed for over three decades. Today these systems are being reshaped by three waves of AI, each of which raises new network optimization problems that EC is well placed to solve.</p>
+    <p class="lead">Network systems—communication, transportation and logistics, information, social, and financial—pose large-scale problems in routing, topology design, resource allocation, and scheduling that evolutionary and nature-inspired computation (EC) has tackled for over three decades. Three waves of AI now bring new ones.</p>
     </div>
     <div class="waves">
       <article class="wave">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l3.6 9.4L37 19l-9.4 3.6L24 32l-3.6-9.4L11 19l9.4-3.6z"/><path d="M38 30l1.6 4.4L44 36l-4.4 1.6L38 42l-1.6-4.4L32 36l4.4-1.6z"/><circle cx="10" cy="38" r="3"/></svg>
         <h3>Generative AI</h3>
-        <p>A demanding new workload and a new design tool. Large-model training and inference must be placed, scheduled, and served across the cloud–edge–device continuum and in AI-native 6G networks, while LLMs and diffusion models can generate heuristics, configurations, and candidate solutions, and act as variation operators and surrogates inside evolutionary search.</p>
+        <p>A new workload and a new tool: large models must be served across cloud, edge, and 6G networks, while LLMs and diffusion models act as operators and surrogates inside EC.</p>
       </article>
       <article class="wave">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="10" r="5"/><circle cx="9" cy="36" r="5"/><circle cx="39" cy="36" r="5"/><path d="M21 14.5L12 31.5M27 14.5l9 17M14 36h20"/></svg>
         <h3>Agentic AI</h3>
-        <p>Networks become systems of autonomous agents that plan, use tools, and coordinate. Designing agent workflows, and the communication topologies through which agents exchange messages, are network optimization problems over discrete, structured search spaces where EC excels.</p>
+        <p>Networks of autonomous agents that plan and coordinate. Their workflows and communication topologies are network optimization problems over structured search spaces, where EC excels.</p>
       </article>
       <article class="wave">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="19" width="14" height="10" rx="3"/><path d="M17 22H9M31 22h8M17 26l-6 6M31 26l6 6"/><circle cx="9" cy="14" r="5"/><circle cx="39" cy="14" r="5"/><path d="M9 19v3M39 19v3M24 29v6M20 39h8"/></svg>
         <h3>Physical AI</h3>
-        <p>Intelligence moves into embodied systems—UAV swarms, connected and autonomous vehicles, and multi-robot fleets—whose sensing, communication, computing, and control must be optimized jointly under tight latency, energy, and safety constraints.</p>
+        <p>UAV swarms, connected vehicles, and robot fleets whose sensing, communication, computing, and control must be optimized jointly under tight latency, energy, and safety limits.</p>
       </article>
     </div>
     <div class="must">
-      <p>We solicit evolutionary and nature-inspired contributions—evolutionary algorithms, swarm intelligence, and multi-objective, multitask, and quality-diversity optimization—in two complementary directions: <strong>EC for networks built on and around generative, agentic, and physical AI</strong>, and <strong>GAI-assisted EC for network problems</strong>. Classical EC advances in TF-INS's established network domains remain fully in scope.</p>
-      <p><strong>Every submission is expected to have an evolutionary or nature-inspired method at its core.</strong> This session, proposed by the IEEE CIS Task Force on Intelligent Network Systems (TF-INS), continues TF-INS's special-session series at CEC and WCCI since 2011 under this broadened scope.</p>
+      <p>We welcome evolutionary algorithms, swarm intelligence, and multi-objective, multitask, and quality-diversity optimization in two directions: <strong>EC for networks built on generative, agentic, and physical AI</strong>, and <strong>GAI-assisted EC for network problems</strong>. Classical EC work in TF-INS's established network domains remains in scope.</p>
+      <p class="core"><strong>Every submission is expected to have an evolutionary or nature-inspired method at its core.</strong></p>
     </div>
   </div>
 </section>

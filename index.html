@@ -70,9 +70,9 @@ background:linear-gradient(var(--bg) calc(var(--a) + var(--l)*0.000),color-mix(i
 .logo{display:flex;align-items:center;padding:16px max(5vw,16px)}
 .logo img{width:min(100%,380px)}
 .photo{position:absolute;top:0;right:0;width:63.6%;height:calc(var(--sh) + var(--fade));overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;
--webkit-mask-image:linear-gradient(90deg,rgb(0 0 0/0.000) 0.0%,rgb(0 0 0/0.038) 4.2%,rgb(0 0 0/0.146) 8.5%,rgb(0 0 0/0.309) 12.8%,rgb(0 0 0/0.500) 17.0%,rgb(0 0 0/0.691) 21.2%,rgb(0 0 0/0.854) 25.5%,rgb(0 0 0/0.962) 29.8%,rgb(0 0 0/1.000) 34.0%),linear-gradient(180deg,rgb(0 0 0/1.000) 40.0%,rgb(0 0 0/0.962) 47.5%,rgb(0 0 0/0.854) 55.0%,rgb(0 0 0/0.691) 62.5%,rgb(0 0 0/0.500) 70.0%,rgb(0 0 0/0.309) 77.5%,rgb(0 0 0/0.146) 85.0%,rgb(0 0 0/0.038) 92.5%,rgb(0 0 0/0.000) 100.0%);-webkit-mask-composite:source-in;
-mask-image:linear-gradient(90deg,rgb(0 0 0/0.000) 0.0%,rgb(0 0 0/0.038) 4.2%,rgb(0 0 0/0.146) 8.5%,rgb(0 0 0/0.309) 12.8%,rgb(0 0 0/0.500) 17.0%,rgb(0 0 0/0.691) 21.2%,rgb(0 0 0/0.854) 25.5%,rgb(0 0 0/0.962) 29.8%,rgb(0 0 0/1.000) 34.0%),linear-gradient(180deg,rgb(0 0 0/1.000) 40.0%,rgb(0 0 0/0.962) 47.5%,rgb(0 0 0/0.854) 55.0%,rgb(0 0 0/0.691) 62.5%,rgb(0 0 0/0.500) 70.0%,rgb(0 0 0/0.309) 77.5%,rgb(0 0 0/0.146) 85.0%,rgb(0 0 0/0.038) 92.5%,rgb(0 0 0/0.000) 100.0%);mask-composite:intersect}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;
+-webkit-mask-image:linear-gradient(90deg,rgb(0 0 0/0.000) 0.0%,rgb(0 0 0/0.038) 2.5%,rgb(0 0 0/0.146) 5.0%,rgb(0 0 0/0.309) 7.5%,rgb(0 0 0/0.500) 10.0%,rgb(0 0 0/0.691) 12.5%,rgb(0 0 0/0.854) 15.0%,rgb(0 0 0/0.962) 17.5%,rgb(0 0 0/1.000) 20.0%),linear-gradient(180deg,rgb(0 0 0/1.000) 40.0%,rgb(0 0 0/0.962) 47.5%,rgb(0 0 0/0.854) 55.0%,rgb(0 0 0/0.691) 62.5%,rgb(0 0 0/0.500) 70.0%,rgb(0 0 0/0.309) 77.5%,rgb(0 0 0/0.146) 85.0%,rgb(0 0 0/0.038) 92.5%,rgb(0 0 0/0.000) 100.0%);-webkit-mask-composite:source-in;
+mask-image:linear-gradient(90deg,rgb(0 0 0/0.000) 0.0%,rgb(0 0 0/0.038) 2.5%,rgb(0 0 0/0.146) 5.0%,rgb(0 0 0/0.309) 7.5%,rgb(0 0 0/0.500) 10.0%,rgb(0 0 0/0.691) 12.5%,rgb(0 0 0/0.854) 15.0%,rgb(0 0 0/0.962) 17.5%,rgb(0 0 0/1.000) 20.0%),linear-gradient(180deg,rgb(0 0 0/1.000) 40.0%,rgb(0 0 0/0.962) 47.5%,rgb(0 0 0/0.854) 55.0%,rgb(0 0 0/0.691) 62.5%,rgb(0 0 0/0.500) 70.0%,rgb(0 0 0/0.309) 77.5%,rgb(0 0 0/0.146) 85.0%,rgb(0 0 0/0.038) 92.5%,rgb(0 0 0/0.000) 100.0%);mask-composite:intersect}
 .title{position:relative;overflow:hidden;padding-block:calc(var(--fade)*.75 + 12px) clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
 #net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .title .wrap{position:relative}
@@ -154,6 +154,7 @@ h1{font-size:clamp(30px,4.1vw,52px);line-height:1.08;margin:0 0 14px;font-weight
 footer{background:var(--navy2);color:#c9d2e6;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center}
 footer img{width:200px}footer p{margin:0;max-width:70ch}footer a{color:var(--green)}
+footer .credit{flex-basis:100%;font-size:13px;color:#9fabc4}footer .credit a{color:inherit}
 
 /* phones */
 @media(max-width:640px){
@@ -196,7 +197,7 @@ h1{font-size:clamp(26px,7.4vw,30px)}
     <a class="logo" href="https://ieeecec.org/2027" title="IEEE CEC 2027 conference website">
       <img src="assets/cec27-logo.png" alt="IEEE CEC 2027 — 2027 IEEE Congress on Evolutionary Computation, Edinburgh, Scotland, July 25–28, 2027">
     </a>
-    <div class="photo"><img src="assets/edinburgh.jpg" alt="Edinburgh skyline with the castle at sunset"></div>
+    <div class="photo"><img src="assets/edinburgh.jpg" alt="Edinburgh Old Town rooftops and the Hub spire under a cloudy sky"></div>
   </div>
   <div class="title">
     <svg id="net" aria-hidden="true"></svg>
@@ -369,6 +370,7 @@ h1{font-size:clamp(26px,7.4vw,30px)}
   <div class="wrap">
     <img src="assets/cec27-logo-rev.png" alt="IEEE CEC 2027">
     <p>NCINS27 is a special session of the 2027 IEEE Congress on Evolutionary Computation, Edinburgh, Scotland, 25–28 July 2027, organized by the IEEE CIS Task Force on Intelligent Network Systems. This page is maintained by the session organizers; the official conference website is&nbsp;<a href="https://ieeecec.org/2027">ieeecec.org/2027</a>.</p>
+    <p class="credit">Edinburgh photo: <a href="https://www.pexels.com/photo/32793402/">Pexels</a></p>
   </div>
 </footer>
 

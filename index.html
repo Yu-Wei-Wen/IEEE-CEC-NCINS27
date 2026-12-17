@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NCINS27 call for papers</title>
-<meta name="claude:search" content="Landing page and call for papers for the NCINS27 special session at IEEE CEC 2027 in Edinburgh, on nature-inspired computing for intelligent network systems with generative, agentic and physical AI. Visitors read the scope, topics, important dates, submission steps, organizers and the history of the session series. It uses the conference's navy and green colours and an Edinburgh skyline photo, with a switcher to compare three draft styles.">
+<meta name="claude:search" content="Landing page and call for papers for the NCINS27 special session at IEEE CEC 2027 in Edinburgh, on nature-inspired computing for intelligent network systems with generative, agentic and physical AI. Visitors read the scope, topics, important dates, submission steps, organizers and the history of the session series. It uses the conference's navy and green colours and an Edinburgh skyline photo, fading from the photo into a navy title band with a moving network graphic.">
 <meta name="description" content="Call for papers: NCINS27 special session at IEEE CEC 2027, Edinburgh, 25–28 July 2027. Nature-Inspired Computing for Intelligent Network Systems in the Era of Generative, Agentic, and Physical AI.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,14 +41,16 @@ nav .btn{min-height:40px;padding:0 16px;flex:none}
 @media(max-width:640px){nav .btn{display:none}}
 
 /* hero */
-.hero{position:relative;color:#fff}
-.strip{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);background:var(--bg);height:clamp(150px,22vw,280px)}
+.hero{--sh:clamp(150px,22vw,280px);--fade:clamp(90px,12vw,180px);position:relative;color:#fff;background:linear-gradient(var(--bg) var(--sh),var(--navy) var(--sh))}
+.strip{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);height:var(--sh)}
 .logo{display:flex;align-items:center;padding:16px max(5vw,16px)}
 .logo img{width:min(100%,380px)}
 .lg-dark{display:none}
-.photo{position:relative;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%);mask-image:linear-gradient(90deg,transparent,#000 28%)}
-.title{position:relative;background:var(--navy);overflow:hidden;padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.photo{position:absolute;top:0;right:0;width:63.6%;height:calc(var(--sh) + var(--fade));overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%),linear-gradient(180deg,#000 45%,#0009 70%,transparent);-webkit-mask-composite:source-in;
+mask-image:linear-gradient(90deg,transparent,#000 28%),linear-gradient(180deg,#000 45%,#0009 70%,transparent);mask-composite:intersect}
+.title{position:relative;overflow:hidden;padding-block:clamp(44px,6vw,84px) clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
 #net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .title .wrap{position:relative}
 .kicker{color:var(--green);font-weight:700;font-size:15px;margin:0 0 14px}
@@ -119,61 +121,14 @@ footer{background:var(--navy2);color:#c9d2e6;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center}
 footer img{width:200px}footer p{margin:0;max-width:70ch}footer a{color:var(--green)}
 
-/* draft style switcher */
-.switch{position:fixed;right:14px;bottom:14px;z-index:50;display:flex;gap:4px;align-items:center;background:#0b1430ee;color:#fff;border-radius:999px;padding:5px 5px 5px 14px;font:600 13px Montserrat,sans-serif;box-shadow:0 6px 24px #0005}
-.switch button{font:inherit;min-height:36px;padding:0 13px;border-radius:999px;border:0;background:transparent;color:#cfd7ea;cursor:pointer}
-.switch button[aria-pressed=true]{background:var(--green);color:#0b1a33}
-@media(max-width:520px){.switch{left:10px;right:10px;justify-content:center}.switch span{display:none}}
-
-/* ===== Variant B: night network hero ===== */
-body.v-b{--bg:#0c1631;--ink:#e8ecf4;--mut:#a9b3c8;--soft:#122046;--line:#26345c;--gink:#7fd062;--card:#0f1b3c;color-scheme:dark}
-.v-b .hero{min-height:min(92vh,880px);display:flex;flex-direction:column;justify-content:flex-end;padding-top:clamp(170px,20vw,210px)}
-.v-b .strip{position:absolute;inset:0;display:block;height:auto;background:#0c1631}
-.v-b .photo{position:absolute;inset:0}
-.v-b .photo img{-webkit-mask-image:none;mask-image:none;object-position:50% 30%}
-.v-b .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0c1631b3 0%,#0c163140 28%,#0c1631cc 55%,#0c1631 100%)}
-.v-b .logo{position:absolute;top:0;left:0;z-index:2;padding-top:22px}
-.v-b .logo img{width:min(60vw,300px)}
-.v-b .kicker{display:inline-block;background:#0c1631d0;padding:4px 12px;border-radius:6px}
-.v-b h1{text-shadow:0 2px 20px #0c1631b0}
-.v-b .lg-light{display:none}.v-b .lg-dark{display:block}
-.v-b .title{background:transparent;position:static;padding-top:0;overflow:visible}
-.v-b .title .wrap{z-index:2}
-.v-b #net{position:absolute;inset:0;z-index:1;width:100%;height:100%}
-.v-b .wave{background:#13224b}
-.v-b .ven{background:#2a3b6b;color:#fff}.v-b .ven.w{background:var(--green);color:var(--navy)}
-.v-b .how li::before{background:var(--green);color:var(--navy)}
-.v-b .dates{background:#13224b}
-
-/* ===== Variant C: minimal text-first ===== */
-body.v-c .photo,body.v-c #net{display:none}
-.v-c .strip{display:block;height:auto;padding-top:28px}
-.v-c .logo img{width:min(70vw,260px)}
-.v-c .hero{color:var(--ink)}
-.v-c .title{background:var(--bg);padding-top:16px}
-.v-c .kicker,.v-c .facts b{color:var(--gink)}
-.v-c .facts li{color:var(--mut)}
-.v-c h1{font-size:clamp(28px,3.4vw,42px)}
-.v-c .acr{background:transparent;color:var(--gink);padding:0;border-radius:0}
-.v-c .btn.ghost{color:var(--ink)}
-.v-c .wrap{max-width:860px}
-.v-c .topics,.v-c .history,.v-c .wave,.v-c .tg,.v-c .box{background:transparent}
-.v-c .tg,.v-c .wave,.v-c .box{padding:0}
-.v-c .waves,.v-c .tgrid,.v-c .ogrid{grid-template-columns:minmax(0,1fr)}
-.v-c .dates{background:var(--bg);color:var(--ink)}.v-c .dates h2{color:var(--ink)}
-.v-c .date{border-color:var(--line)}.v-c .date span,.v-c .dates .note{color:var(--mut)}
-.v-c .date.next b,.v-c .dates a{color:var(--gink)}
-.v-c .band{border-top:1px solid var(--line)}
-.v-c .hgrid{grid-template-columns:minmax(0,1fr)}
-
-/* dark theme for variants A and C: reversed logo on dark ground */
-:root[data-theme=dark] body:not(.v-b) .lg-light{display:none}
-:root[data-theme=dark] body:not(.v-b) .lg-dark{display:block}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body:not(.v-b) .lg-light{display:none}:root:not([data-theme=light]) body:not(.v-b) .lg-dark{display:block}}
+/* dark theme: reversed logo on dark ground */
+:root[data-theme=dark] .lg-light{display:none}
+:root[data-theme=dark] .lg-dark{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-light{display:none}:root:not([data-theme=light]) .lg-dark{display:block}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body class="v-a">
+<body>
 
 <nav aria-label="Sections">
   <a class="brand" href="#top">NCINS<span>27</span></a>
@@ -352,20 +307,8 @@ body.v-c .photo,body.v-c #net{display:none}
   </div>
 </footer>
 
-<div class="switch" role="group" aria-label="Draft style preview">
-  <span>Draft style:</span>
-  <button id="s-a" data-v="v-a" aria-pressed="true">A · Brand</button>
-  <button id="s-b" data-v="v-b" aria-pressed="false">B · Night</button>
-  <button id="s-c" data-v="v-c" aria-pressed="false">C · Minimal</button>
-</div>
-
 <script>
 {
-  /* style switcher (draft only) */
-  const btns=[...document.querySelectorAll('.switch button')];
-  const setV=v=>{document.body.className=v;btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));try{localStorage.setItem('ncins-style',v)}catch(e){};draw()};
-  btns.forEach(b=>b.addEventListener('click',()=>setV(b.dataset.v)));
-
   /* dates: mark past / next, countdown */
   const today=new Date();today.setHours(0,0,0,0);
   const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
@@ -391,8 +334,7 @@ body.v-c .photo,body.v-c #net{display:none}
   const lines=[];
   function frame(){
     if(!W||!H)return;
-    const isB=document.body.classList.contains('v-b');
-    const left=isB?0:.42; /* in style A keep the graphic to the right of the text */
+    const left=.42; /* keep the graphic to the right of the text */
     const dmax=Math.min(170,W*.18);let k=0;
     for(const n of nodes){if(!still.matches){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>1)n.vx*=-1;if(n.y<0||n.y>1)n.vy*=-1}}
     const P=nodes.map(n=>[(left+n.x*(1-left))*W,n.y*H]);
@@ -400,18 +342,15 @@ body.v-c .photo,body.v-c #net{display:none}
       const dx=P[i][0]-P[j][0],dy=P[i][1]-P[j][1],d=Math.hypot(dx,dy);
       if(d<dmax){let l=lines[k];if(!l){l=document.createElementNS(NS,'line');l.setAttribute('stroke','#ffffff');gE.append(l);lines.push(l)}
         l.setAttribute('x1',P[i][0]);l.setAttribute('y1',P[i][1]);l.setAttribute('x2',P[j][0]);l.setAttribute('y2',P[j][1]);
-        l.setAttribute('stroke-opacity',((1-d/dmax)*(isB?.45:.28)).toFixed(3));l.style.display='';k++}
+        l.setAttribute('stroke-opacity',((1-d/dmax)*.28).toFixed(3));l.style.display='';k++}
     }
     for(let i=k;i<lines.length;i++)lines[i].style.display='none';
-    circles.forEach((c,i)=>{c.setAttribute('cx',P[i][0]);c.setAttribute('cy',P[i][1]);c.setAttribute('fill-opacity',isB?.9:.75)});
+    circles.forEach((c,i)=>{c.setAttribute('cx',P[i][0]);c.setAttribute('cy',P[i][1]);c.setAttribute('fill-opacity',.75)});
   }
   function loop(){frame();raf=still.matches?0:requestAnimationFrame(loop)}
   function draw(){W=svg.clientWidth;H=svg.clientHeight;cancelAnimationFrame(raf);if(W&&H)loop()}
   const ro=new ResizeObserver(draw);ro.observe(svg);
 
-  let saved='v-a';try{saved=localStorage.getItem('ncins-style')||'v-a'}catch(e){}
-  if(!['v-a','v-b','v-c'].includes(saved))saved='v-a';
-  setV(saved);
 }
 </script>
 </body>

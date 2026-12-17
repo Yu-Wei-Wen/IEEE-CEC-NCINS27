@@ -29,10 +29,12 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.brand,.btn,.kicker,.acr,.date b,.yr{font-family:Montserrat,system-ui,sans-serif}
 h2{font-size:clamp(26px,3.2vw,38px);line-height:1.1;margin:0 0 18px;font-weight:800}
-.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px clamp(24px,5vw,72px);align-items:end;margin-bottom:28px}
+.head{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);gap:14px clamp(24px,5vw,72px);align-items:end;margin-bottom:28px}
 .head h2,.head .lead{margin:0;max-width:none}
 @media(max-width:820px){.head{grid-template-columns:minmax(0,1fr)}}
 h3{font-size:19px;line-height:1.25;margin:0 0 8px;font-weight:700}
+h2,h3,.lead{text-wrap:balance}p,li,.date span{text-wrap:pretty}
+.nw{white-space:nowrap}
 p{margin:0 0 14px}a{color:var(--gink)}
 .scroll{overflow-x:auto;scrollbar-width:none}.scroll a{flex:none}img{max-width:100%;display:block}
 .band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
@@ -46,7 +48,7 @@ p{margin:0 0 14px}a{color:var(--gink)}
 nav{position:sticky;top:0;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);background:var(--navy);color:#fff;z-index:20}
 .brand{font-weight:800;font-size:18px;color:#fff;text-decoration:none;flex:none;padding-block:10px}.brand span{color:var(--green)}
 nav .scroll{display:flex;gap:4px;flex:1;white-space:nowrap}
-nav .scroll a{color:#dfe5f1;text-decoration:none;padding:10px 10px;font-weight:600;font-size:15px;border-radius:6px}
+nav .scroll a{color:#dfe5f1;text-decoration:none;padding:10px 11px;font-weight:600;font-size:16.5px;border-radius:6px}
 nav .scroll a:hover{background:#ffffff1a;color:#fff}
 nav .btn{min-height:40px;padding:0 16px;flex:none}
 #menu{display:none}
@@ -58,7 +60,7 @@ nav .btn{margin-left:auto;padding:0 14px;font-size:14px;min-height:44px}
 #menu .x,nav.open #menu .bars{display:none}nav.open #menu .x{display:block}
 nav .scroll{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--navy);padding:4px max(5vw,16px) 14px;border-top:1px solid #ffffff26;box-shadow:0 14px 28px #0007;white-space:normal}
 nav.open .scroll{display:flex}
-nav .scroll a{padding:13px 4px;font-size:17px;border-radius:0;border-bottom:1px solid #ffffff1a}
+nav .scroll a{padding:13px 4px;font-size:18px;border-radius:0;border-bottom:1px solid #ffffff1a}
 nav .scroll a:last-child{border-bottom:0}}
 
 /* hero */
@@ -171,6 +173,7 @@ h1{font-size:clamp(26px,7.4vw,30px)}
 .date em{grid-column:1/-1;min-height:0}.date em:empty{display:none}
 .date b{font-size:17px;white-space:nowrap}
 .tl:not(.all) li:nth-child(n+7){display:none}}
+@media(max-width:400px){.date{grid-template-columns:minmax(0,1fr)}.date b{margin-bottom:2px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -198,15 +201,15 @@ h1{font-size:clamp(26px,7.4vw,30px)}
   <div class="title">
     <svg id="net" aria-hidden="true"></svg>
     <div class="wrap">
-      <p class="kicker">Call for papers · Special session at IEEE CEC 2027</p>
+      <p class="kicker">Call for papers · Special session at IEEE CEC&nbsp;2027</p>
       <h1>Nature-Inspired Computing for Intelligent Network Systems in the Era of Generative, Agentic, and Physical AI</h1>
       <p class="acr">NCINS27</p>
       <ul class="facts">
-        <li><b>Full paper deadline</b><span>28 February 2027 <span id="left"></span></span></li>
-        <li><b>Where and when</b>Edinburgh, Scotland · 25–28 July 2027</li>
-        <li><b>Organized by</b>IEEE CIS Task Force on Intelligent Network Systems</li>
+        <li><b>Full paper deadline</b><span>28 February 2027&nbsp;<span id="left"></span></span></li>
+        <li><b>Where and when</b>Edinburgh, Scotland · 25–28 July&nbsp;2027</li>
+        <li><b>Organized by</b>IEEE CIS Task Force on Intelligent Network&nbsp;Systems</li>
       </ul>
-      <p class="cta"><a class="btn" href="#submit">How to submit</a><a class="btn ghost" href="#topics">See the topics</a></p>
+      <p class="cta"><a class="btn" href="#submit">How to submit</a><a class="btn ghost" href="#topics">See the&nbsp;topics</a></p>
     </div>
   </div>
 </header>
@@ -216,27 +219,27 @@ h1{font-size:clamp(26px,7.4vw,30px)}
   <div class="wrap">
     <div class="head">
     <h2>Three waves of AI are creating new network optimization problems</h2>
-    <p class="lead">Network systems—communication, transportation and logistics, information, social, and financial—pose large-scale problems in routing, topology design, resource allocation, and scheduling that evolutionary and nature-inspired computation (EC) has tackled for over three decades. Three waves of AI now bring new ones.</p>
+    <p class="lead">Network systems—communication, transportation and logistics, information, social, and financial—pose large-scale problems in routing, topology design, resource allocation, and scheduling that evolutionary and nature-inspired computation (EC) has tackled for over three decades. Three waves of AI now bring new&nbsp;ones.</p>
     </div>
     <div class="waves">
       <article class="wave">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l3.6 9.4L37 19l-9.4 3.6L24 32l-3.6-9.4L11 19l9.4-3.6z"/><path d="M38 30l1.6 4.4L44 36l-4.4 1.6L38 42l-1.6-4.4L32 36l4.4-1.6z"/><circle cx="10" cy="38" r="3"/></svg>
-        <h3>Generative AI</h3>
-        <p>A new workload and a new tool: large models must be served across cloud, edge, and 6G networks, while LLMs and diffusion models act as operators and surrogates inside EC.</p>
+        <h3>Generative&nbsp;AI</h3>
+        <p>A new workload and a new tool: large models must be served across cloud, edge, and 6G networks, while LLMs and diffusion models act as operators and surrogates inside&nbsp;EC.</p>
       </article>
       <article class="wave">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="10" r="5"/><circle cx="9" cy="36" r="5"/><circle cx="39" cy="36" r="5"/><path d="M21 14.5L12 31.5M27 14.5l9 17M14 36h20"/></svg>
-        <h3>Agentic AI</h3>
-        <p>Networks of autonomous agents that plan and coordinate. Their workflows and communication topologies are network optimization problems over structured search spaces, where EC excels.</p>
+        <h3>Agentic&nbsp;AI</h3>
+        <p>Networks of autonomous agents that plan and coordinate. Their workflows and communication topologies are network optimization problems over structured search spaces, where EC&nbsp;excels.</p>
       </article>
       <article class="wave">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="19" width="14" height="10" rx="3"/><path d="M17 22H9M31 22h8M17 26l-6 6M31 26l6 6"/><circle cx="9" cy="14" r="5"/><circle cx="39" cy="14" r="5"/><path d="M9 19v3M39 19v3M24 29v6M20 39h8"/></svg>
-        <h3>Physical AI</h3>
-        <p>UAV swarms, connected vehicles, and robot fleets whose sensing, communication, computing, and control must be optimized jointly under tight latency, energy, and safety limits.</p>
+        <h3>Physical&nbsp;AI</h3>
+        <p>UAV swarms, connected vehicles, and robot fleets whose sensing, communication, computing, and control must be optimized jointly under tight latency, energy, and safety&nbsp;limits.</p>
       </article>
     </div>
     <div class="must">
-      <p>We welcome evolutionary algorithms, swarm intelligence, and multi-objective, multitask, and quality-diversity optimization in two directions: <strong>EC for networks built on generative, agentic, and physical AI</strong>, and <strong>GAI-assisted EC for network problems</strong>. Classical EC work in TF-INS's established network domains remains in scope.</p>
+      <p>We welcome evolutionary algorithms, swarm intelligence, and multi-objective, multitask, and quality-diversity optimization in two directions: <strong>EC for networks built on generative, agentic, and physical AI</strong>, and <strong>GAI-assisted EC for network problems</strong>. Classical EC work in <span class="nw">TF-INS</span>'s established network domains remains in&nbsp;scope.</p>
     </div>
   </div>
 </section>
@@ -244,62 +247,62 @@ h1{font-size:clamp(26px,7.4vw,30px)}
 <section class="band core" aria-label="Scope requirement">
   <div class="wrap">
     <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#62bb46"/><path d="M14 24.5l7 7 13-14" fill="none" stroke="#172a53" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <p>Every submission is expected to have an evolutionary or nature-inspired method at its core.</p>
+    <p>Every submission is expected to have an evolutionary or nature-inspired method at its&nbsp;core.</p>
   </div>
 </section>
 
 <section class="band topics" id="topics">
   <div class="wrap">
     <div class="head">
-    <h2>Topics of interest</h2>
-    <p class="lead">Topics include, but are not limited to, evolutionary and nature-inspired methods for:</p>
+    <h2>Topics of&nbsp;interest</h2>
+    <p class="lead">Topics include, but are not limited to, evolutionary and nature-inspired methods&nbsp;for:</p>
     </div>
     <div class="tgrid">
-      <div class="tg"><h3>Generative AI and network systems</h3><ul>
-        <li>LLM-assisted design of heuristics for routing, scheduling, and resource allocation</li>
-        <li>LLMs and diffusion models as operators, surrogates, or solution generators in EC</li>
-        <li>Evolutionary optimization of prompts, architectures, and model merging for network-deployed models</li>
-        <li>Placement and serving of generative-AI workloads across cloud, edge, and devices; AI-native 6G</li>
-        <li>Generative digital twins and scenario generation for network optimization</li></ul></div>
-      <div class="tg"><h3>Agentic AI and network systems</h3><ul>
-        <li>Evolutionary design of agent workflows and multi-agent organizations</li>
-        <li>Optimization of communication topologies in LLM-based multi-agent systems</li>
-        <li>Intent-based, autonomous, and self-healing network management</li>
-        <li>Cost-, latency-, and energy-aware agent orchestration</li>
-        <li>Robustness and adversarial testing of agentic network systems</li></ul></div>
-      <div class="tg"><h3>Physical AI and network systems</h3><ul>
-        <li>Task allocation, path planning, and coverage in UAV-swarm, vehicular, and multi-robot networks</li>
-        <li>Joint optimization of sensing, communication, computing, and control, including ISAC</li>
-        <li>Low-altitude and space–air–ground integrated networks</li>
-        <li>Edge offloading and collaborative inference for embodied agents</li>
-        <li>Evolutionary robotics and quality-diversity for networked embodied systems</li></ul></div>
-      <div class="tg"><h3>Established TF-INS domains</h3><ul>
-        <li>Communication, transportation and logistics, information, social, financial, and energy networks</li>
-        <li>6G, edge/fog, IoT, and digital-twin networks</li>
-        <li>Dynamic, large-scale, many-objective, and multitask network optimization</li>
-        <li>Benchmarks, datasets, and real-world applications</li></ul></div>
+      <div class="tg"><h3>Generative AI and network&nbsp;systems</h3><ul>
+        <li>LLM-assisted design of heuristics for routing, scheduling, and resource&nbsp;allocation</li>
+        <li>LLMs and diffusion models as operators, surrogates, or solution generators in&nbsp;EC</li>
+        <li>Evolutionary optimization of prompts, architectures, and model merging for <span class="nw">network-deployed</span> models</li>
+        <li>Placement and serving of <span class="nw">generative-AI</span> workloads across cloud, edge, and devices; <span class="nw">AI-native</span>&nbsp;6G</li>
+        <li>Generative digital twins and scenario generation for network&nbsp;optimization</li></ul></div>
+      <div class="tg"><h3>Agentic AI and network&nbsp;systems</h3><ul>
+        <li>Evolutionary design of agent workflows and <span class="nw">multi-agent</span>&nbsp;organizations</li>
+        <li>Optimization of communication topologies in <span class="nw">LLM-based</span> <span class="nw">multi-agent</span>&nbsp;systems</li>
+        <li>Intent-based, autonomous, and <span class="nw">self-healing</span> network&nbsp;management</li>
+        <li>Cost-, latency-, and <span class="nw">energy-aware</span> agent&nbsp;orchestration</li>
+        <li>Robustness and adversarial testing of agentic network&nbsp;systems</li></ul></div>
+      <div class="tg"><h3>Physical AI and network&nbsp;systems</h3><ul>
+        <li>Task allocation, path planning, and coverage in <span class="nw">UAV-swarm</span>, vehicular, and <span class="nw">multi-robot</span>&nbsp;networks</li>
+        <li>Joint optimization of sensing, communication, computing, and control, including&nbsp;ISAC</li>
+        <li>Low-altitude and <span class="nw">space–air–ground</span> integrated&nbsp;networks</li>
+        <li>Edge offloading and collaborative inference for embodied&nbsp;agents</li>
+        <li>Evolutionary robotics and <span class="nw">quality-diversity</span> for networked embodied&nbsp;systems</li></ul></div>
+      <div class="tg"><h3>Established <span class="nw">TF-INS</span>&nbsp;domains</h3><ul>
+        <li>Communication, transportation and logistics, information, social, financial, and energy&nbsp;networks</li>
+        <li>6G, edge/fog, IoT, and <span class="nw">digital-twin</span> networks</li>
+        <li>Dynamic, <span class="nw">large-scale</span>, <span class="nw">many-objective</span>, and multitask network&nbsp;optimization</li>
+        <li>Benchmarks, datasets, and <span class="nw">real-world</span> applications</li></ul></div>
     </div>
   </div>
 </section>
 
 <section class="band dates" id="dates">
   <div class="wrap">
-    <h2>Important dates</h2>
+    <h2>Important&nbsp;dates</h2>
     <ol class="steps">
-      <li class="date" data-d="2027-02-28"><em></em><b>28 Feb 2027</b><span>Full paper submission deadline</span></li>
-      <li class="date" data-d="2027-03-15"><em></em><b>15 Mar 2027</b><span>Short paper submission deadline</span></li>
+      <li class="date" data-d="2027-02-28"><em></em><b>28 Feb 2027</b><span>Full paper submission&nbsp;deadline</span></li>
+      <li class="date" data-d="2027-03-15"><em></em><b>15 Mar 2027</b><span>Short paper submission&nbsp;deadline</span></li>
       <li class="date" data-d="2027-04-07"><em></em><b>7 Apr 2027</b><span>Paper acceptance notification</span></li>
-      <li class="date" data-d="2027-05-01"><em></em><b>1 May 2027</b><span>Final paper submission and early registration</span></li>
-      <li class="date" data-d="2027-07-28"><em></em><b>25–28 Jul 2027</b><span>IEEE CEC 2027, Edinburgh</span></li>
+      <li class="date" data-d="2027-05-01"><em></em><b>1 May 2027</b><span>Final paper submission and early&nbsp;registration</span></li>
+      <li class="date" data-d="2027-07-28"><em></em><b>25–28 Jul 2027</b><span>IEEE CEC 2027,&nbsp;Edinburgh</span></li>
     </ol>
-    <p class="note">Dates follow the official IEEE CEC 2027 call for papers; the conference states that no extension will be given for paper deadlines. Always check <a href="https://ieeecec.org/2027">ieeecec.org/2027</a> for updates.</p>
+    <p class="note">Dates follow the official IEEE CEC 2027 call for papers; the conference states that no extension will be given for paper deadlines. Always check <a href="https://ieeecec.org/2027">ieeecec.org/2027</a> for&nbsp;updates.</p>
   </div>
 </section>
 
 <section class="band" id="submit">
   <div class="wrap sgrid">
     <div>
-      <h2>Submit through the IEEE CEC 2027 system</h2>
+      <h2>Submit through the IEEE CEC 2027&nbsp;system</h2>
       <ol class="how">
         <li><div><h3>Prepare your paper</h3><p><strong>Make sure an evolutionary or nature-inspired method is at the core of your work.</strong> Then follow the IEEE CEC 2027 author guidelines and the IEEE conference template, as for any regular CEC paper.</p></div></li>
         <li><div><h3>Submit before the deadline</h3><p>Upload the paper through the official IEEE CEC 2027 paper submission system, linked from the conference website.</p></div></li>
@@ -308,11 +311,11 @@ h1{font-size:clamp(26px,7.4vw,30px)}
       </ol>
     </div>
     <aside class="box">
-      <h3>Author guidelines and submission</h3>
-      <p>Templates, page limits, and the submission link are on the official conference website.</p>
-      <p><a class="btn" href="https://ieeecec.org/2027">Go to ieeecec.org/2027</a></p>
+      <h3>Author guidelines and&nbsp;submission</h3>
+      <p>Templates, page limits, and the submission link are on the official conference&nbsp;website.</p>
+      <p><a class="btn" href="https://ieeecec.org/2027">Go to&nbsp;ieeecec.org/2027</a></p>
       <h3>Questions?</h3>
-      <p style="margin:0">Write to Yu-Wei Wen at <a href="mailto:ywwen@nuu.edu.tw">ywwen@nuu.edu.tw</a>.</p>
+      <p style="margin:0">Write to Yu-Wei Wen at&nbsp;<a href="mailto:ywwen@nuu.edu.tw">ywwen@nuu.edu.tw</a>.</p>
     </aside>
   </div>
 </section>
@@ -321,9 +324,9 @@ h1{font-size:clamp(26px,7.4vw,30px)}
   <div class="wrap">
     <h2>Organizers</h2>
     <div class="ogrid">
-      <article class="org"><h3>Yu-Wei Wen</h3><p class="aff">National United University, Taiwan</p><p>Assistant Professor of Computer Science and Information Engineering. Chair of the IEEE CIS Task Force on Intelligent Network Systems since 2025; Associate Editor of <i>Memetic Computing</i>.</p></article>
-      <article class="org"><h3>Chuan-Kang Ting <span class="fellow">IEEE Fellow</span></h3><p class="aff">National Tsing Hua University, Taiwan</p><p>Professor of Computer Science. Former Editor-in-Chief of <i>IEEE Computational Intelligence Magazine</i> and <i>Memetic Computing</i>; Associate Editor of <i>IEEE TEVC</i> and <i>IEEE TETCI</i>.</p></article>
-      <article class="org"><h3>Rung-Tzuo Liaw</h3><p class="aff">Fu Jen Catholic University, Taiwan</p><p>Associate Professor. Chair of the IEEE CIS Task Force on Intelligent Network Systems (2021–2024); Editorial Board member of <i>Memetic Computing</i> since 2020.</p></article>
+      <article class="org"><h3>Yu-Wei&nbsp;Wen</h3><p class="aff">National United University,&nbsp;Taiwan</p><p>Assistant Professor of Computer Science and Information Engineering. Chair of the IEEE CIS Task Force on Intelligent Network Systems since 2025; Associate Editor of <i>Memetic&nbsp;Computing</i>.</p></article>
+      <article class="org"><h3>Chuan-Kang Ting <span class="fellow">IEEE&nbsp;Fellow</span></h3><p class="aff">National Tsing Hua University,&nbsp;Taiwan</p><p>Professor of Computer Science. Former Editor-in-Chief of <i>IEEE Computational Intelligence Magazine</i> and <i>Memetic Computing</i>; Associate Editor of <i>IEEE TEVC</i> and <i>IEEE&nbsp;TETCI</i>.</p></article>
+      <article class="org"><h3>Rung-Tzuo&nbsp;Liaw</h3><p class="aff">Fu Jen Catholic University,&nbsp;Taiwan</p><p>Associate Professor. Chair of the IEEE CIS Task Force on Intelligent Network Systems (2021–2024); Editorial Board member of <i>Memetic Computing</i> since&nbsp;2020.</p></article>
     </div>
     <p class="contact">Contact: <a href="mailto:ywwen@nuu.edu.tw">ywwen@nuu.edu.tw</a></p>
   </div>
@@ -332,27 +335,27 @@ h1{font-size:clamp(26px,7.4vw,30px)}
 <section class="band history" id="history">
   <div class="wrap hgrid">
     <div>
-      <h2>A series running since 2011</h2>
+      <h2>A series running since&nbsp;2011</h2>
       <p class="big">16</p>
-      <p>special sessions organized by TF-INS at IEEE CEC and WCCI, most recently as NCINS in 2022–2024. NCINS27 broadens the scope to generative, agentic, and physical AI.</p>
-      <p><a href="https://sites.google.com/view/ieee-cis-tf-ins">IEEE CIS TF-INS website</a></p>
+      <p>special sessions organized by <span class="nw">TF-INS</span> at IEEE CEC and WCCI, most recently as NCINS in 2022–2024. NCINS27 broadens the scope to generative, agentic, and physical&nbsp;AI.</p>
+      <p><a href="https://sites.google.com/view/ieee-cis-tf-ins">IEEE CIS <span class="nw">TF-INS</span>&nbsp;website</a></p>
     </div>
     <div>
     <ul class="tl" id="tl">
-      <li><span class="yr">2024</span><span class="ven w">WCCI</span><span>Nature-inspired Computing in Intelligent Network Systems (NCINS24)</span></li>
-      <li><span class="yr">2023</span><span class="ven">CEC</span><span>Nature-inspired Computing in Intelligent Network Systems (NCINS23)</span></li>
-      <li><span class="yr">2022</span><span class="ven w">WCCI</span><span>Nature-inspired Computing in Intelligent Network Systems (NCINS22)</span></li>
-      <li><span class="yr">2021</span><span class="ven">CEC</span><span>Evolutionary Computation in Intelligent Transportation Systems (ECINS21)</span></li>
-      <li><span class="yr">2019</span><span class="ven">CEC</span><span>Evolutionary Computation in Intelligent Transportation Systems (ECITS19)</span></li>
-      <li><span class="yr">2019</span><span class="ven">CEC</span><span>Smart Logistics (SL19)</span></li>
-      <li><span class="yr">2018</span><span class="ven w">WCCI</span><span>Evolutionary Computation for Communication Networks (ECCN18)</span></li>
-      <li><span class="yr">2018</span><span class="ven w">WCCI</span><span>Intelligent Transportation and Logistics Networks (ITLN18)</span></li>
+      <li><span class="yr">2024</span><span class="ven w">WCCI</span><span>Nature-inspired Computing in Intelligent Network Systems&nbsp;(NCINS24)</span></li>
+      <li><span class="yr">2023</span><span class="ven">CEC</span><span>Nature-inspired Computing in Intelligent Network Systems&nbsp;(NCINS23)</span></li>
+      <li><span class="yr">2022</span><span class="ven w">WCCI</span><span>Nature-inspired Computing in Intelligent Network Systems&nbsp;(NCINS22)</span></li>
+      <li><span class="yr">2021</span><span class="ven">CEC</span><span>Evolutionary Computation in Intelligent Transportation Systems&nbsp;(ECINS21)</span></li>
+      <li><span class="yr">2019</span><span class="ven">CEC</span><span>Evolutionary Computation in Intelligent Transportation Systems&nbsp;(ECITS19)</span></li>
+      <li><span class="yr">2019</span><span class="ven">CEC</span><span>Smart Logistics&nbsp;(SL19)</span></li>
+      <li><span class="yr">2018</span><span class="ven w">WCCI</span><span>Evolutionary Computation for Communication Networks&nbsp;(ECCN18)</span></li>
+      <li><span class="yr">2018</span><span class="ven w">WCCI</span><span>Intelligent Transportation and Logistics Networks&nbsp;(ITLN18)</span></li>
       <li><span class="yr">2017</span><span class="ven">CEC</span><span>Intelligent Network Systems (CEC2017-INS)</span></li>
-      <li><span class="yr">2016</span><span class="ven w">WCCI</span><span>Optimization Methods in Energy Internet System</span></li>
-      <li><span class="yr">2015</span><span class="ven">CEC</span><span>Intelligence Network Systems</span></li>
-      <li><span class="yr">2014</span><span class="ven w">WCCI</span><span>Intelligence Network Systems</span></li>
-      <li><span class="yr">2012</span><span class="ven w">WCCI</span><span>Intelligence Network Systems</span></li>
-      <li><span class="yr">2011</span><span class="ven">CEC</span><span>Evolutionary Computation in Network Optimization</span></li>
+      <li><span class="yr">2016</span><span class="ven w">WCCI</span><span>Optimization Methods in Energy Internet&nbsp;System</span></li>
+      <li><span class="yr">2015</span><span class="ven">CEC</span><span>Intelligence Network&nbsp;Systems</span></li>
+      <li><span class="yr">2014</span><span class="ven w">WCCI</span><span>Intelligence Network&nbsp;Systems</span></li>
+      <li><span class="yr">2012</span><span class="ven w">WCCI</span><span>Intelligence Network&nbsp;Systems</span></li>
+      <li><span class="yr">2011</span><span class="ven">CEC</span><span>Evolutionary Computation in Network&nbsp;Optimization</span></li>
       <li><span class="yr">2011</span><span class="ven">CEC</span><span>EvoComnet2011</span></li>
       <li><span class="yr">2011</span><span class="ven">CEC</span><span>EvoTranslog2011</span></li>
     </ul>
@@ -365,7 +368,7 @@ h1{font-size:clamp(26px,7.4vw,30px)}
 <footer class="band">
   <div class="wrap">
     <img src="assets/cec27-logo-rev.png" alt="IEEE CEC 2027">
-    <p>NCINS27 is a special session of the 2027 IEEE Congress on Evolutionary Computation, Edinburgh, Scotland, 25–28 July 2027, organized by the IEEE CIS Task Force on Intelligent Network Systems. This page is maintained by the session organizers; the official conference website is <a href="https://ieeecec.org/2027">ieeecec.org/2027</a>.</p>
+    <p>NCINS27 is a special session of the 2027 IEEE Congress on Evolutionary Computation, Edinburgh, Scotland, 25–28 July 2027, organized by the IEEE CIS Task Force on Intelligent Network Systems. This page is maintained by the session organizers; the official conference website is&nbsp;<a href="https://ieeecec.org/2027">ieeecec.org/2027</a>.</p>
   </div>
 </footer>
 

@@ -16,4 +16,4 @@ Live page: https://yu-wei-wen.github.io/IEEE-CEC-NCINS27/
 - **Submission link:** the buttons point to https://ieeecec.org/2027. Replace them with the submission system's URL once it is announced.
 - **Link preview:** if the title or deadline changes, update the `og:` meta tags in `<head>` and regenerate `assets/og-image.jpg` (1200 × 630).
 
-Dates follow the official IEEE CEC 2027 call for papers (November 2026). The CEC 2027 logo comes from the conference's materials. The Edinburgh photo is from Pexels (https://www.pexels.com/photo/32793402/), free to use under the Pexels license.
+Dates follow the official IEEE CEC 2027 call for papers (November 2026). The CEC 2027 logo comes from the conference's materials. The Edinburgh photo is by Clément Proust on Pexels (https://www.pexels.com/photo/32793402/), free to use under the Pexels license.
